@@ -1,0 +1,9 @@
+die_zeit:
+    target: dev
+    
+    outputs:
+    
+        dev:
+            type: duckdb
+            path: ../data/die_zeit.duckdb
+            threads: 4

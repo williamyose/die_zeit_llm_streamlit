@@ -1,0 +1,1 @@
+{"_invocation_id": "4a66186a-6a04-4310-adad-07c0403244ca", "linked": {"0": {"name": "source.die_zeit.scrape.staging_articles", "type": "source", "succ": [1]}, "1": {"name": "model.die_zeit.stg_articles", "type": "model", "succ": [2]}, "2": {"name": "model.die_zeit.dim_category", "type": "model"}}}

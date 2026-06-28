@@ -1,0 +1,22 @@
+name: 'die_zeit'
+version: '1.0'
+config-version: 2
+
+profile: 'die_zeit'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+
+models:
+    die_zeit:
+    
+        staging:
+            +materialized: view
+            
+        marts:
+            dimension:
+                +materialized: table
+            
+        ai:
+            +materialized: table

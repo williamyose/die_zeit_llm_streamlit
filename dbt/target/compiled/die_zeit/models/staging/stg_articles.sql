@@ -1,0 +1,1 @@
+select * from "die_zeit"."main"."staging_articles"
